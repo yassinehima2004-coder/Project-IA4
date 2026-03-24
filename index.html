@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VibeTunes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="header">
+    <h1 id="app-title">VibeTunes</h1>
+    <input type="text" id="search-bar" placeholder="Rechercher une chanson..." />
+  </header>
+
+  <main id="main-player">
+    <section id="player-card">
+      <img
+        id="cover-image"
+        src="data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Crect width='100%25' height='100%25' fill='%231e293b'/%3E%3Ctext x='50%25' y='50%25' fill='white' font-size='34' text-anchor='middle' dominant-baseline='middle' font-family='Arial'%3ECover%3C/text%3E%3C/svg%3E"
+        alt="Pochette"
+      />
+
+      <h2 id="song-title">Song Title</h2>
+      <p id="artist-name">Artist Name</p>
+
+      <div id="controls">
+        <button id="prev-btn" aria-label="Précédent">⏮</button>
+        <button id="play-btn" aria-label="Lecture">▶</button>
+        <button id="next-btn" aria-label="Suivant">⏭</button>
+      </div>
+
+      <input type="range" id="progress-bar" value="0" min="0" max="100" />
+      <p id="time-display">0:00 / 0:00</p>
+    </section>
+  </main>
+
+  <section id="top-tracks-section">
+    <h3 id="top-tracks-title">Top Tracks</h3>
+    <div id="tracks-container"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
